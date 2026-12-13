@@ -1,0 +1,29 @@
+body{
+    min-height:  100vh;
+background-image:url(newimage.jpg) ;
+background-size: cover;
+background-repeat: no-repeat;
+margin: -5px;
+padding-top: 0%;
+border-top: 0ch
+;
+
+}
+#intro {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+.text4{
+color:rgb(112, 46,70);
+align-items:center;
+font-family:"UnifrakturMaguntia","Uncial Antiqua";
+font: weight 400;
+font-size:50px; 
+text-shadow: 0 0 10px #702E46;
+}
